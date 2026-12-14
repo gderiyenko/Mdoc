@@ -1,0 +1,14 @@
+{
+  "name": "mdoc",
+  "version": "1.0.0",
+  "description": "Fast, keyboard-first macOS floating launcher and dock panel",
+  "main": "electron/main.js",
+  "scripts": {
+    "build": "./build.sh",
+    "start": "env -u ELECTRON_RUN_AS_NODE ./node_modules/electron/dist/Electron.app/Contents/MacOS/Electron .",
+    "dev": "env -u ELECTRON_RUN_AS_NODE MDOC_DEV=1 ./node_modules/electron/dist/Electron.app/Contents/MacOS/Electron ."
+  },
+  "devDependencies": {
+    "electron": "^35.0.0"
+  }
+}

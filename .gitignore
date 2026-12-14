@@ -1,0 +1,14 @@
+.DS_Store
+Mdoc.app
+node_modules/
+bun.lock
+.env
+
+# Ignore all personal scripts; keep only generic demo scripts and example config
+scripts/*
+!scripts/config.env.example
+!scripts/hello.sh
+!scripts/theme.sh
+!scripts/pass.sh
+!scripts/trash.sh
+!scripts/fail_demo.sh
